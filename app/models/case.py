@@ -8,6 +8,7 @@ class Case(Base):
 
     # 기본 정보
     company_name = Column(String, nullable=False, index=True)
+    korean_name = Column(String, nullable=True)  # 한글 회사명 (앱 표시용)
     industry = Column(String, nullable=False, index=True)
     founded_year = Column(Integer, nullable=True)
     failed_year = Column(Integer, nullable=True)
@@ -20,6 +21,7 @@ class Case(Base):
     failure_types = Column(JSON, nullable=False, default=list)  # ["market-fit", "financial"]
     stage = Column(String, nullable=True)  # pre-seed, seed, series-a, ...
     revenue_model = Column(String, nullable=True)  # subscription, marketplace, ...
+    is_premium = Column(Boolean, nullable=False, default=False)
 
     # 정량 데이터 (CompanyMetrics)
     total_funding = Column(Float, nullable=True)  # 총 투자 유치 (USD)
@@ -39,7 +41,8 @@ class Case(Base):
     edges = Column(JSON, nullable=True)  # [{source, target, label}]
 
     # 핵심 교훈
-    key_lessons = Column(JSON, nullable=True)  # ["lesson1", "lesson2"]
+    key_lessons = Column(JSON, nullable=True)  # ["lesson1", "lesson2"] (매칭/프롬프트용)
+    lessons = Column(JSON, nullable=True)  # [{text, category}] (앱 표시용)
     sources = Column(JSON, nullable=True)  # ["url1", "url2"]
 
     # 관계

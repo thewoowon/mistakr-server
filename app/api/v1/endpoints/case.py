@@ -47,6 +47,8 @@ def get_case(case_id: int, db: Session = Depends(get_db)):
         "data": {
             "id": case.id,
             "company_name": case.company_name,
+            "korean_name": case.korean_name,
+            "is_premium": bool(case.is_premium),
             "industry": case.industry,
             "founded_year": case.founded_year,
             "failed_year": case.failed_year,
@@ -69,6 +71,7 @@ def get_case(case_id: int, db: Session = Depends(get_db)):
             "nodes": case.nodes,
             "edges": case.edges,
             "key_lessons": case.key_lessons,
+            "lessons": case.lessons,
             "sources": case.sources,
             "failure_causes": detail["failure_causes"],
             "warning_signs": detail["warning_signs"],

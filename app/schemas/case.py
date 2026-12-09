@@ -6,6 +6,8 @@ from datetime import datetime
 class CaseListResponse(BaseModel):
     id: int
     company_name: str
+    korean_name: Optional[str] = None
+    is_premium: bool = False
     industry: str
     one_liner: Optional[str]
     failure_types: List[str]
@@ -14,6 +16,7 @@ class CaseListResponse(BaseModel):
     failed_year: Optional[int]
     total_funding: Optional[float]
     logo_url: Optional[str]
+    country: Optional[str] = None
 
     class Config:
         from_attributes = True
@@ -22,6 +25,8 @@ class CaseListResponse(BaseModel):
 class CaseDetailResponse(BaseModel):
     id: int
     company_name: str
+    korean_name: Optional[str] = None
+    is_premium: bool = False
     industry: str
     founded_year: Optional[int]
     failed_year: Optional[int]
@@ -44,6 +49,7 @@ class CaseDetailResponse(BaseModel):
     nodes: Optional[list]
     edges: Optional[list]
     key_lessons: Optional[List[str]]
+    lessons: Optional[list] = None
     sources: Optional[List[str]]
     failure_causes: Optional[list] = None
     warning_signs: Optional[list] = None

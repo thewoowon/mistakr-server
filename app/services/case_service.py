@@ -1,10 +1,17 @@
 from typing import List, Optional
+from sqlalchemy import or_
 from sqlalchemy.orm import Session
 from app.models.case import Case, FailureCause, WarningSign, Counterfactual, Competitor, MarketCondition
 
 
 def get_all_cases(db: Session, skip: int = 0, limit: int = 50) -> List[Case]:
-    return db.query(Case).order_by(Case.created_at.desc()).offset(skip).limit(limit).all()
+    return (
+        db.query(Case)
+        .order_by(Case.created_at.desc(), Case.id.asc())
+        .offset(skip)
+        .limit(limit)
+        .all()
+    )
 
 
 def get_case_by_id(db: Session, case_id: int) -> Optional[Case]:
@@ -14,10 +21,15 @@ def get_case_by_id(db: Session, case_id: int) -> Optional[Case]:
 def search_cases(db: Session, query: str, industry: Optional[str] = None) -> List[Case]:
     q = db.query(Case)
     if query:
-        q = q.filter(Case.company_name.ilike(f"%{query}%"))
+        q = q.filter(
+            or_(
+                Case.company_name.ilike(f"%{query}%"),
+                Case.korean_name.ilike(f"%{query}%"),
+            )
+        )
     if industry:
         q = q.filter(Case.industry == industry)
-    return q.order_by(Case.created_at.desc()).all()
+    return q.order_by(Case.created_at.desc(), Case.id.asc()).all()
 
 
 def get_case_detail(db: Session, case_id: int) -> Optional[dict]:
