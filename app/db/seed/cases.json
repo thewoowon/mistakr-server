@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "slug": "theranos",
+    "company_name": "Theranos",
+    "korean_name": "테라노스",
+    "industry": "Healthcare Tech",
+    "founded_year": 2003,
+    "failed_year": 2018,
+    "country": "US",
+    "one_liner": "혁신적인 혈액 검사 기술을 약속했지만 사기로 밝혀진 사례",
+    "description": "엘리자베스 홈즈가 설립한 Theranos는 한 방울의 피로 수백 가지 검사를 할 수 있다고 주장했지만, 기술이 작동하지 않았고 결국 사기로 판명되어 창업자가 유죄 판결을 받았다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/64ca569e-c6e2-40d6-1183-b1db3de14c00/public",
+    "failure_types": [
+      "fraud",
+      "technology",
+      "regulatory"
+    ],
+    "total_funding": 700000000,
+    "is_premium": false,
+    "nodes": [
+      {
+        "node_id": 1,
+        "label": "창업",
+        "date": "2003-01",
+        "node_type": "start",
+        "description": "스탠포드 중퇴 후 19세에 창업",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 2,
+        "label": "시리즈A $6M",
+        "date": "2004-06",
+        "node_type": "funding",
+        "description": "초기 투자 유치 성공",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 3,
+        "label": "Walgreens 파트너십",
+        "date": "2013-09",
+        "node_type": "funding",
+        "description": "대형 약국 체인과 계약",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 4,
+        "label": "WSJ 폭로 기사",
+        "date": "2015-10",
+        "node_type": "crisis",
+        "description": "기술 사기 의혹 제기",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 5,
+        "label": "FDA 조사",
+        "date": "2016-01",
+        "node_type": "crisis",
+        "description": "규제 당국 조사 시작",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 6,
+        "label": "파산",
+        "date": "2018-09",
+        "node_type": "shutdown",
+        "description": "회사 청산",
+        "x": null,
+        "y": null
+      }
+    ],
+    "edges": [
+      {
+        "from_node": 1,
+        "to_node": 2,
+        "label": "투자 유치",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 2,
+        "to_node": 3,
+        "label": "성장",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 3,
+        "to_node": 4,
+        "label": "과대광고 발각",
+        "edge_type": "cause"
+      },
+      {
+        "from_node": 4,
+        "to_node": 5,
+        "label": "조사 착수",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 5,
+        "to_node": 6,
+        "label": "법적 문제",
+        "edge_type": "consequence"
+      }
+    ],
+    "lessons": [
+      {
+        "text": "기술 검증 없는 과대광고는 언젠가 들통난다",
+        "category": "product"
+      },
+      {
+        "text": "투명성 부재는 신뢰를 무너뜨린다",
+        "category": "team"
+      },
+      {
+        "text": "규제 산업에서의 컴플라이언스는 선택이 아닌 필수다",
+        "category": "market"
+      }
+    ],
+    "key_lessons": [
+      "기술 검증 없는 과대광고는 언젠가 들통난다",
+      "투명성 부재는 신뢰를 무너뜨린다",
+      "규제 산업에서의 컴플라이언스는 선택이 아닌 필수다"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "wework",
+    "company_name": "WeWork",
+    "korean_name": "위워크",
+    "industry": "Real Estate Tech",
+    "founded_year": 2010,
+    "failed_year": 2023,
+    "country": "US",
+    "one_liner": "공유 오피스의 혁신을 약속했지만 과대평가와 경영 문제로 몰락",
+    "description": "WeWork는 공유 오피스 시장을 혁신하겠다며 최대 470억 달러 가치평가를 받았으나, IPO 실패 후 가치가 급락하고 결국 파산 신청에 이르렀다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/0565cc78-7f09-4759-b0a2-af8da891e200/public",
+    "failure_types": [
+      "overvaluation",
+      "governance",
+      "market"
+    ],
+    "total_funding": 22000000000,
+    "is_premium": true,
+    "nodes": [
+      {
+        "node_id": 1,
+        "label": "창업",
+        "date": "2010-01",
+        "node_type": "start",
+        "description": "Adam Neumann과 Miguel McKelvey가 공동 창업",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 2,
+        "label": "SoftBank $4.4B",
+        "date": "2017-08",
+        "node_type": "funding",
+        "description": "소프트뱅크로부터 대규모 투자 유치",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 3,
+        "label": "$47B 가치평가",
+        "date": "2019-01",
+        "node_type": "funding",
+        "description": "역대 최고 가치평가 달성",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 4,
+        "label": "IPO 철회",
+        "date": "2019-09",
+        "node_type": "crisis",
+        "description": "S-1 공시 후 거버넌스 문제 노출, IPO 철회",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 5,
+        "label": "CEO 사임",
+        "date": "2019-10",
+        "node_type": "crisis",
+        "description": "Adam Neumann CEO 사임",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 6,
+        "label": "파산 신청",
+        "date": "2023-11",
+        "node_type": "shutdown",
+        "description": "Chapter 11 파산 보호 신청",
+        "x": null,
+        "y": null
+      }
+    ],
+    "edges": [
+      {
+        "from_node": 1,
+        "to_node": 2,
+        "label": "급성장",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 2,
+        "to_node": 3,
+        "label": "확장",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 3,
+        "to_node": 4,
+        "label": "거버넌스 노출",
+        "edge_type": "cause"
+      },
+      {
+        "from_node": 4,
+        "to_node": 5,
+        "label": "책임 추궁",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 5,
+        "to_node": 6,
+        "label": "구조조정 실패",
+        "edge_type": "consequence"
+      }
+    ],
+    "lessons": [
+      {
+        "text": "기업 가치평가는 실제 수익성에 기반해야 한다",
+        "category": "finance"
+      },
+      {
+        "text": "창업자 중심 거버넌스는 위험할 수 있다",
+        "category": "team"
+      },
+      {
+        "text": "빠른 확장보다 지속 가능한 성장이 중요하다",
+        "category": "market"
+      }
+    ],
+    "key_lessons": [
+      "기업 가치평가는 실제 수익성에 기반해야 한다",
+      "창업자 중심 거버넌스는 위험할 수 있다",
+      "빠른 확장보다 지속 가능한 성장이 중요하다"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "quibi",
+    "company_name": "Quibi",
+    "korean_name": "퀴비",
+    "industry": "Entertainment",
+    "founded_year": 2018,
+    "failed_year": 2020,
+    "country": "US",
+    "one_liner": "모바일 전용 스트리밍 서비스의 빠른 실패",
+    "description": "Jeffrey Katzenberg와 Meg Whitman이 설립한 Quibi는 10분 이하의 짧은 콘텐츠에 집중했지만, 출시 6개월 만에 서비스를 종료했다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/b5b2283b-3593-4c3a-cc38-36a6c7411e00/public",
+    "failure_types": [
+      "product",
+      "market",
+      "timing"
+    ],
+    "total_funding": 1750000000,
+    "is_premium": false,
+    "nodes": [
+      {
+        "node_id": 1,
+        "label": "창업",
+        "date": "2018-08",
+        "node_type": "start",
+        "description": "Jeffrey Katzenberg와 Meg Whitman이 설립",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 2,
+        "label": "$1B 투자",
+        "date": "2019-03",
+        "node_type": "funding",
+        "description": "출시 전 10억 달러 투자 유치",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 3,
+        "label": "서비스 런칭",
+        "date": "2020-04",
+        "node_type": "funding",
+        "description": "코로나 팬데믹 중 서비스 출시",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 4,
+        "label": "구독자 부진",
+        "date": "2020-07",
+        "node_type": "crisis",
+        "description": "예상 대비 저조한 구독자 수",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 5,
+        "label": "서비스 종료",
+        "date": "2020-10",
+        "node_type": "shutdown",
+        "description": "출시 6개월 만에 서비스 종료 발표",
+        "x": null,
+        "y": null
+      }
+    ],
+    "edges": [
+      {
+        "from_node": 1,
+        "to_node": 2,
+        "label": "투자 유치",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 2,
+        "to_node": 3,
+        "label": "제품 개발",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 3,
+        "to_node": 4,
+        "label": "시장 반응",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 4,
+        "to_node": 5,
+        "label": "빠른 결정",
+        "edge_type": "consequence"
+      }
+    ],
+    "lessons": [
+      {
+        "text": "제품-시장 적합성을 검증하기 전에 대규모 투자는 위험하다",
+        "category": "product"
+      },
+      {
+        "text": "사용자 행동을 바꾸려면 압도적인 가치가 필요하다",
+        "category": "product"
+      },
+      {
+        "text": "시장 타이밍과 외부 환경을 고려해야 한다",
+        "category": "market"
+      }
+    ],
+    "key_lessons": [
+      "제품-시장 적합성을 검증하기 전에 대규모 투자는 위험하다",
+      "사용자 행동을 바꾸려면 압도적인 가치가 필요하다",
+      "시장 타이밍과 외부 환경을 고려해야 한다"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "ftx",
+    "company_name": "FTX",
+    "korean_name": "FTX",
+    "industry": "Cryptocurrency",
+    "founded_year": 2019,
+    "failed_year": 2022,
+    "country": "BS",
+    "one_liner": "세계 2위 암호화폐 거래소의 극적인 붕괴",
+    "description": "Sam Bankman-Fried가 설립한 FTX는 320억 달러 가치평가를 받았으나, 고객 자금 유용 스캔들로 파산하고 창업자는 형사 기소되었다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/017b2dd4-551a-4e36-9fbb-d8649011ad00/public",
+    "failure_types": [
+      "fraud",
+      "governance",
+      "regulatory"
+    ],
+    "total_funding": 1800000000,
+    "is_premium": true,
+    "nodes": [
+      {
+        "node_id": 1,
+        "label": "창업",
+        "date": "2019-05",
+        "node_type": "start",
+        "description": "Sam Bankman-Fried가 홍콩에서 설립",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 2,
+        "label": "시리즈B $900M",
+        "date": "2021-07",
+        "node_type": "funding",
+        "description": "180억 달러 가치평가로 투자 유치",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 3,
+        "label": "$32B 가치평가",
+        "date": "2022-01",
+        "node_type": "funding",
+        "description": "시리즈C로 320억 달러 가치평가",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 4,
+        "label": "CoinDesk 폭로",
+        "date": "2022-11-02",
+        "node_type": "crisis",
+        "description": "Alameda Research의 재무 문제 폭로",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 5,
+        "label": "Binance 인수 포기",
+        "date": "2022-11-09",
+        "node_type": "crisis",
+        "description": "Binance가 FTX 인수 포기 발표",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 6,
+        "label": "파산",
+        "date": "2022-11-11",
+        "node_type": "shutdown",
+        "description": "Chapter 11 파산 신청, SBF 체포",
+        "x": null,
+        "y": null
+      }
+    ],
+    "edges": [
+      {
+        "from_node": 1,
+        "to_node": 2,
+        "label": "급성장",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 2,
+        "to_node": 3,
+        "label": "시장 확대",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 3,
+        "to_node": 4,
+        "label": "내부 문제",
+        "edge_type": "cause"
+      },
+      {
+        "from_node": 4,
+        "to_node": 5,
+        "label": "신뢰 붕괴",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 5,
+        "to_node": 6,
+        "label": "뱅크런",
+        "edge_type": "consequence"
+      }
+    ],
+    "lessons": [
+      {
+        "text": "고객 자금과 회사 자금은 철저히 분리해야 한다",
+        "category": "finance"
+      },
+      {
+        "text": "내부 통제와 감사의 중요성을 간과하면 안 된다",
+        "category": "team"
+      },
+      {
+        "text": "규제 회피는 장기적으로 더 큰 리스크를 초래한다",
+        "category": "market"
+      }
+    ],
+    "key_lessons": [
+      "고객 자금과 회사 자금은 철저히 분리해야 한다",
+      "내부 통제와 감사의 중요성을 간과하면 안 된다",
+      "규제 회피는 장기적으로 더 큰 리스크를 초래한다"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "juicero",
+    "company_name": "Juicero",
+    "korean_name": "주이스로",
+    "industry": "Consumer Tech",
+    "founded_year": 2013,
+    "failed_year": 2017,
+    "country": "US",
+    "one_liner": "700달러 주스 기계의 불필요함이 드러나다",
+    "description": "Juicero는 고급 냉압착 주스 기계를 판매했으나, 전용 팩을 손으로 짜도 된다는 것이 밝혀지면서 조롱거리가 되어 폐업했다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/83861cbe-d3ff-46fe-c121-c099648b3400/public",
+    "failure_types": [
+      "product",
+      "market",
+      "pricing"
+    ],
+    "total_funding": 120000000,
+    "is_premium": false,
+    "nodes": [
+      {
+        "node_id": 1,
+        "label": "창업",
+        "date": "2013-01",
+        "node_type": "start",
+        "description": "Doug Evans가 설립",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 2,
+        "label": "$120M 투자",
+        "date": "2016-03",
+        "node_type": "funding",
+        "description": "Google Ventures 등으로부터 투자 유치",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 3,
+        "label": "제품 출시 $699",
+        "date": "2016-03",
+        "node_type": "funding",
+        "description": "699달러 주스 기계 출시",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 4,
+        "label": "Bloomberg 폭로",
+        "date": "2017-04",
+        "node_type": "crisis",
+        "description": "팩을 손으로 짜도 된다는 기사 발행",
+        "x": null,
+        "y": null
+      },
+      {
+        "node_id": 5,
+        "label": "폐업",
+        "date": "2017-09",
+        "node_type": "shutdown",
+        "description": "5개월 만에 폐업 발표",
+        "x": null,
+        "y": null
+      }
+    ],
+    "edges": [
+      {
+        "from_node": 1,
+        "to_node": 2,
+        "label": "투자 유치",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 2,
+        "to_node": 3,
+        "label": "제품 출시",
+        "edge_type": "consequence"
+      },
+      {
+        "from_node": 3,
+        "to_node": 4,
+        "label": "문제 발견",
+        "edge_type": "cause"
+      },
+      {
+        "from_node": 4,
+        "to_node": 5,
+        "label": "신뢰 상실",
+        "edge_type": "consequence"
+      }
+    ],
+    "lessons": [
+      {
+        "text": "기술이 정말 필요한지 검증해야 한다",
+        "category": "product"
+      },
+      {
+        "text": "고객이 지불할 가치가 있는지 확인하라",
+        "category": "market"
+      }
+    ],
+    "key_lessons": [
+      "기술이 정말 필요한지 검증해야 한다",
+      "고객이 지불할 가치가 있는지 확인하라"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "pets-com",
+    "company_name": "Pets.com",
+    "korean_name": "펫닷컴",
+    "industry": "E-commerce",
+    "founded_year": 1998,
+    "failed_year": 2000,
+    "country": "US",
+    "one_liner": "닷컴 버블의 상징적인 실패 사례",
+    "description": "Pets.com은 반려동물 용품 온라인 판매로 유명했으나, 지속 불가능한 비즈니스 모델과 닷컴 버블 붕괴로 IPO 9개월 만에 폐업했다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/19111de4-7004-435c-fe02-2a5f12e30d00/public",
+    "failure_types": [
+      "market",
+      "timing",
+      "business-model"
+    ],
+    "total_funding": 110000000,
+    "is_premium": false,
+    "nodes": [],
+    "edges": [],
+    "lessons": [],
+    "key_lessons": []
+  },
+  {
+    "id": 7,
+    "slug": "moviepass",
+    "company_name": "MoviePass",
+    "korean_name": "무비패스",
+    "industry": "Entertainment",
+    "founded_year": 2011,
+    "failed_year": 2019,
+    "country": "US",
+    "one_liner": "월 $10에 무제한 영화? 지속 불가능한 모델",
+    "description": "MoviePass는 월 $9.95에 하루 한 편의 영화를 볼 수 있는 구독 서비스를 제공했으나, 영화당 손실이 발생하는 구조로 인해 파산했다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/eb6cb3a6-bcfe-46db-464b-d328f63cf700/public",
+    "failure_types": [
+      "business-model",
+      "pricing",
+      "market"
+    ],
+    "total_funding": 68000000,
+    "is_premium": false,
+    "nodes": [],
+    "edges": [],
+    "lessons": [],
+    "key_lessons": []
+  },
+  {
+    "id": 8,
+    "slug": "jawbone",
+    "company_name": "Jawbone",
+    "korean_name": "조본",
+    "industry": "Consumer Tech",
+    "founded_year": 1999,
+    "failed_year": 2017,
+    "country": "US",
+    "one_liner": "웨어러블 선구자의 몰락",
+    "description": "Jawbone은 블루투스 헤드셋과 피트니스 트래커로 유명했으나, Fitbit과의 경쟁에서 밀리고 제품 품질 문제로 청산되었다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/4c091103-e754-41ff-1093-6c3e069e6a00/public",
+    "failure_types": [
+      "product",
+      "competition",
+      "market"
+    ],
+    "total_funding": 930000000,
+    "is_premium": true,
+    "nodes": [],
+    "edges": [],
+    "lessons": [],
+    "key_lessons": []
+  },
+  {
+    "id": 9,
+    "slug": "zenefits",
+    "company_name": "Zenefits",
+    "korean_name": "제네핏츠",
+    "industry": "Enterprise SaaS",
+    "founded_year": 2013,
+    "failed_year": null,
+    "country": "US",
+    "one_liner": "HR 테크 유니콘의 규제 위반 스캔들",
+    "description": "Zenefits는 HR 소프트웨어로 45억 달러 가치평가를 받았으나, 보험 라이선스 없이 영업한 것이 발각되어 CEO가 사임하고 가치가 급락했다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/e71a1d86-321d-43d9-aa7d-fdefe87c3d00/public",
+    "failure_types": [
+      "regulatory",
+      "governance",
+      "culture"
+    ],
+    "total_funding": 584000000,
+    "is_premium": false,
+    "nodes": [],
+    "edges": [],
+    "lessons": [],
+    "key_lessons": []
+  },
+  {
+    "id": 10,
+    "slug": "solyndra",
+    "company_name": "Solyndra",
+    "korean_name": "솔린드라",
+    "industry": "Clean Tech",
+    "founded_year": 2005,
+    "failed_year": 2011,
+    "country": "US",
+    "one_liner": "정부 지원을 받은 태양광 스타트업의 실패",
+    "description": "Solyndra는 혁신적인 원통형 태양광 패널을 개발했으나, 중국 경쟁사의 저가 공세와 실리콘 가격 하락으로 파산했다.",
+    "logo_url": "https://imagedelivery.net/qmdSe0AX6QIQWTpSPOJywA/903f384c-684f-467d-8c4c-0ef78409ba00/public",
+    "failure_types": [
+      "market",
+      "technology",
+      "competition"
+    ],
+    "total_funding": 1000000000,
+    "is_premium": true,
+    "nodes": [],
+    "edges": [],
+    "lessons": [],
+    "key_lessons": []
+  }
+]

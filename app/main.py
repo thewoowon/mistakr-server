@@ -30,6 +30,10 @@ async def lifespan(app: FastAPI):
     Base.metadata.create_all(bind=sync_engine)
     print("Database tables created successfully!")
 
+    from app.db.seed_cases import ensure_case_columns, seed_cases_if_empty
+    ensure_case_columns(sync_engine)
+    seed_cases_if_empty(sync_engine)
+
     yield
     print("Lifespan: Shutting down...")
 
